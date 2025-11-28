@@ -1,0 +1,137 @@
+/* =========================================================
+   STYLE.CSS — 힐링송 웹페이지 스타일 (업데이트 완료)
+   ========================================================= */
+
+/* 1. 전체 페이지 기본 설정 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Noto Sans KR', sans-serif;
+
+    /* 🌊 바다 이미지 배경 적용 */
+    background: url("wave_bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    /* ✨ 배경 효과: 밝기↓ + 블러↑ */
+    filter: brightness(0.78) blur(3px);
+
+    color: #333;
+}
+
+
+
+/* 2. 헤더 영역 */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    font-family: 'Nanum Pen Script', cursive;
+    font-size: 4rem;
+    color: #3a6f7d;
+    margin-bottom: 10px;
+}
+
+/* 카드 제목용 폰트 */
+.song-title {
+    font-family: 'Gowun Dodum', sans-serif;
+    font-size: 1.9rem;
+    margin-bottom: 15px;
+    color: #265c53;
+}
+
+/* 3. 노래 섹션 */
+.song-section {
+    padding: 50px 20px;
+}
+
+/* ------------------------------------------------------------- */
+/* ✨ 두 카드 좌우 가로 배치 */
+.songs-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-top: 40px;
+}
+
+/* ✨ 카드 내부 세로 배치 */
+.column-layout {
+    display: flex;
+    flex-direction: column !important;
+    align-items: center;
+    text-align: center;
+}
+
+/* ------------------------------------------------------------- */
+/* 카드 스타일 */
+.song-container {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(80, 80, 80, 0.15);
+    width: 450px;
+}
+
+/* 썸네일 이미지 */
+.thumbnail {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 16px;
+    box-shadow: 0px 6px 12px rgba(60, 60, 60, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.thumbnail:hover {
+    transform: scale(1.03);
+}
+
+/* 텍스트 정보 */
+.song-info {
+    margin-top: 20px;
+}
+
+/* 유튜브 버튼 */
+.youtube-link {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #3a6f7d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.youtube-link:hover {
+    background: #2c545d;
+}
+
+/* 곡 설명 */
+.story {
+    margin-top: 20px;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* footer */
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.footer h3 {
+    font-family: 'Nanum Pen Script', cursive;
+    font-size: 2rem;
+    color: #336f63;
+}
+
+.footer p {
+    font-size: 1rem;
+    color: #555;
+}
